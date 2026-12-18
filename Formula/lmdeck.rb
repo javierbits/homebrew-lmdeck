@@ -1,28 +1,28 @@
 class Lmdeck < Formula
   desc "Run local LLM recipes: quant, engine, hardware, and multi-node"
   homepage "https://github.com/javierbits/lmdeck"
-  version "0.3.3"
+  version "0.3.4"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/javierbits/lmdeck/releases/download/v0.3.3/lmdeck-0.3.3-aarch64-apple-darwin.tar.gz"
-      sha256 "d4ff592498985c2027788e75cccc0a061d0377073896421500a57693e9a5d1c0"
+      url "https://github.com/javierbits/lmdeck/releases/download/v0.3.4/lmdeck-0.3.4-aarch64-apple-darwin.tar.gz"
+      sha256 "3072a2e26e608a461c6f0c190376952b2146e4517b17edfdfbbe9ad35129f79a"
     end
     on_intel do
-      url "https://github.com/javierbits/lmdeck/releases/download/v0.3.3/lmdeck-0.3.3-x86_64-apple-darwin.tar.gz"
-      sha256 "aab012e3f517a096f504dcabbe0f79c6c86429216468d39139a87004350af2dd"
+      url "https://github.com/javierbits/lmdeck/releases/download/v0.3.4/lmdeck-0.3.4-x86_64-apple-darwin.tar.gz"
+      sha256 "855a3003736bf777ad32a43326bdc82165d7b45480bbaad87858dcd39336966c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/javierbits/lmdeck/releases/download/v0.3.3/lmdeck-0.3.3-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "507c6cb1c802dc50c89b0978608654f658052d69560912cf2e353279bc71be82"
+      url "https://github.com/javierbits/lmdeck/releases/download/v0.3.4/lmdeck-0.3.4-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "5e2ee0cddfa62a0e84ef46776ecbbfe603e3f369b92e4ab56c5807844d3abb92"
     end
     on_intel do
-      url "https://github.com/javierbits/lmdeck/releases/download/v0.3.3/lmdeck-0.3.3-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "e5c1aff3d5cae9b2c10cce1067bee21c20b9229955defb0c20eaf2d14f480506"
+      url "https://github.com/javierbits/lmdeck/releases/download/v0.3.4/lmdeck-0.3.4-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "7072175315f3325bb3b52cd77b01dab0b2c8fa320367d77db7f8b42b42f03b5a"
     end
   end
 
@@ -31,6 +31,6 @@ class Lmdeck < Formula
   end
 
   test do
-    assert_match "lmdeck 0.3.3", shell_output("#{bin}/lmdeck --version")
+    assert_match "lmdeck 0.3.4", shell_output("#{bin}/lmdeck --version")
   end
 end
